@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Sans 3 Variable", "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Newsreader Variable", Newsreader, Georgia, "Times New Roman", serif;
+  --color-brand: #2372af;
+  --color-brand-dark: #1a5684;
+  --color-ink: #142433;
+  --color-muted: #3d5163;
+  --color-paper: #f4f8fb;
+  --color-line: #d9e3ec;
+  --color-navy: #102433;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+::selection {
+  background: #d3e6f5;
+  color: #142433;
+}
+
+:focus-visible {
+  outline: 2px solid #1a5684;
+  outline-offset: 3px;
+}
+
+[data-theme="inverse"] :focus-visible {
+  outline-color: #fff;
+}
+
+.break-anywhere {
+  overflow-wrap: anywhere;
+}
