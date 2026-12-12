@@ -29,7 +29,7 @@ export function Footer() {
           </div>
           <ul className="flex flex-col gap-2 text-sm font-semibold">
             <li>
-              <a className="hover:underline" href={`mailto:${site.email}`}>
+              <a className="break-anywhere hover:underline" href={`mailto:${site.email}`}>
                 {site.email}
               </a>
             </li>

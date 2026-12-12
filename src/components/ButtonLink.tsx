@@ -27,7 +27,7 @@ export function ButtonLink({
   return (
     <a
       href={href}
-      className={`inline-flex min-h-11 items-center justify-center rounded-full px-5 py-2.5 text-center text-base font-semibold transition-colors ${variants[variant]} ${className}`}
+      className={`inline-flex max-w-full min-h-11 items-center justify-center rounded-full px-5 py-2.5 text-center text-base font-semibold break-anywhere transition-colors ${variants[variant]} ${className}`}
       {...(external
         ? { target: "_blank", rel: "noopener noreferrer" }
         : {})}

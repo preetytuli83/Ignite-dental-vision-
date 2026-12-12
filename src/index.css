@@ -48,3 +48,7 @@ body {
 [data-theme="inverse"] :focus-visible {
   outline-color: #fff;
 }
+
+.break-anywhere {
+  overflow-wrap: anywhere;
+}

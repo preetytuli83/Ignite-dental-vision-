@@ -22,7 +22,7 @@ export function Enrol() {
               <h3 className="mt-4 font-serif text-2xl leading-snug font-medium text-ink">
                 {step.title}
               </h3>
-              <p className="mt-3 text-pretty text-muted">{step.text}</p>
+              <p className="mt-3 text-pretty break-anywhere text-muted">{step.text}</p>
             </li>
           ))}
         </ol>
@@ -32,15 +32,31 @@ export function Enrol() {
           data-theme="inverse"
         >
           <h3 className="font-serif text-3xl font-medium">Contact IGNITE Dental Vision</h3>
-          <p className="mt-3 max-w-2xl text-pretty text-white/85">
-            Email {site.email}, or join the WhatsApp Community, “{site.communityName}”, for
-            practice updates and the free monthly 45-minute SJT practice session on Zoom.
+          <p className="mt-3 max-w-2xl text-pretty break-anywhere text-white/85">
+            Email{" "}
+            <a
+              href={enquiryMailto("IGNITE Dental Vision")}
+              className="font-semibold underline decoration-white/40 underline-offset-2"
+            >
+              {site.email}
+            </a>
+            , or join the WhatsApp Community, “{site.communityName}”, for practice updates
+            and the free monthly 45-minute SJT practice session on Zoom.
           </p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-            <ButtonLink href={enquiryMailto("IGNITE Dental Vision")} variant="inverse">
-              Email {site.email}
+            <ButtonLink
+              href={enquiryMailto("IGNITE Dental Vision")}
+              variant="inverse"
+              className="w-full sm:w-auto"
+            >
+              Enquire by email
             </ButtonLink>
-            <ButtonLink href={site.whatsapp} variant="inverse-ghost" external>
+            <ButtonLink
+              href={site.whatsapp}
+              variant="inverse-ghost"
+              external
+              className="w-full sm:w-auto"
+            >
               Join the WhatsApp Community
             </ButtonLink>
           </div>
