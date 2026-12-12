@@ -21,6 +21,4 @@ npm run preview
 
 `vite.config.ts` sets `base: './'` so images and scripts load on the project site and stay portable if the repository is renamed.
 
-`.github/workflows/deploy.yml` publishes `dist/` to GitHub Pages on every push to `main`, and when the workflow is run manually. The live site is [https://preetytuli83.github.io/Ignite-dental-vision-/](https://preetytuli83.github.io/Ignite-dental-vision-/).
-
-In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
+`.github/workflows/deploy.yml` publishes `dist/` to GitHub Pages on every push to `main`, and when the workflow is run manually. The first run turns Pages on and sets the source to GitHub Actions. The live site is [https://preetytuli83.github.io/Ignite-dental-vision-/](https://preetytuli83.github.io/Ignite-dental-vision-/).
